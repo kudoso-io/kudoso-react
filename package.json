@@ -1,0 +1,60 @@
+{
+  "name": "@kudoso/react",
+  "version": "0.1.0",
+  "description": "Embed your Kudoso testimonial wall in any React or Next.js app with a single component.",
+  "license": "MIT",
+  "author": "Kudoso (https://kudoso.io)",
+  "homepage": "https://kudoso.io",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kudoso-io/kudoso-react.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kudoso-io/kudoso-react/issues"
+  },
+  "keywords": [
+    "testimonials",
+    "social-proof",
+    "reviews",
+    "react",
+    "nextjs",
+    "kudoso",
+    "widget",
+    "embed"
+  ],
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
